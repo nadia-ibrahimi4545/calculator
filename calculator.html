@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Calc — ماشین حساب</title>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="device">
+  <div class="device-head">
+    <div class="brand">
+      <span class="brand-dot"></span>
+      <span class="brand-name">Calc</span>
+    </div>
+    <div class="mode-toggle">
+      <button class="mode-btn" id="btn-deg" title="Toggle degree/radian (future)" aria-label="Mode" disabled style="opacity:.35;cursor:default">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="screen">
+    <span class="screen-tag" id="screen-tag">READY</span>
+    <div class="screen-history" id="history"></div>
+    <div class="screen-main" id="display">0</div>
+  </div>
+
+  <div class="keypad">
+    <button class="key fn" data-action="clear">AC</button>
+    <button class="key fn" data-action="negate">+/−</button>
+    <button class="key fn" data-action="percent">%</button>
+    <button class="key op" data-action="op" data-value="÷">÷</button>
+
+    <button class="key num" data-action="num" data-value="7">7</button>
+    <button class="key num" data-action="num" data-value="8">8</button>
+    <button class="key num" data-action="num" data-value="9">9</button>
+    <button class="key op" data-action="op" data-value="×">×</button>
+
+    <button class="key num" data-action="num" data-value="4">4</button>
+    <button class="key num" data-action="num" data-value="5">5</button>
+    <button class="key num" data-action="num" data-value="6">6</button>
+    <button class="key op" data-action="op" data-value="−">−</button>
+
+    <button class="key num" data-action="num" data-value="1">1</button>
+    <button class="key num" data-action="num" data-value="2">2</button>
+    <button class="key num" data-action="num" data-value="3">3</button>
+    <button class="key op" data-action="op" data-value="+">+</button>
+
+    <button class="key num zero" data-action="num" data-value="0">0</button>
+    <button class="key num" data-action="decimal">.</button>
+    <button class="key eq" data-action="equals">=</button>
+  </div>
+</div>
+<script src="./script.js"></script>
+
+</body>
+</html>
